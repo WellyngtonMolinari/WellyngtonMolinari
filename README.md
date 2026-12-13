@@ -1,8 +1,8 @@
-# Olá! Eu sou Wellyngton Molinari 👋
+# Olá! Eu sou Wellyngton Molinari
 
 Bem-vindo ao meu GitHub! Este perfil reúne projetos de desenvolvimento, aplicações, jogos, automações e estudos. Para facilitar a navegação, os projetos estão organizados em repositórios por área.
 
-## 🧭 Projetos por categoria
+## Projetos por categoria
 
 | Área | O que você encontra | Repositório |
 |---|---|---|
@@ -13,7 +13,7 @@ Bem-vindo ao meu GitHub! Este perfil reúne projetos de desenvolvimento, aplica�
 | Estudos e Aprendizado | Cursos, exercícios, quizzes e projetos de estudo | [Learning-Projects](https://github.com/WellyngtonMolinari/Learning-Projects) |
 | Comunidades de Jogos | Mods, mapas, rankings e ferramentas para comunidades de jogos | [Gaming-Community](https://github.com/WellyngtonMolinari/Gaming-Community) |
 
-## 📌 Navegação rápida
+## Navegação rápida
 
 - [Desenvolvimento Web](https://github.com/WellyngtonMolinari/Web-Development)
 - [Sistemas e Aplicações](https://github.com/WellyngtonMolinari/Business-Systems)
@@ -22,10 +22,10 @@ Bem-vindo ao meu GitHub! Este perfil reúne projetos de desenvolvimento, aplica�
 - [Estudos e Aprendizado](https://github.com/WellyngtonMolinari/Learning-Projects)
 - [Comunidades de Jogos](https://github.com/WellyngtonMolinari/Gaming-Community)
 
-## 📂 Sobre a organização
+## Sobre a organização
 
 Os projetos foram agrupados por finalidade para tornar o perfil mais simples de explorar. Cada projeto permanece em sua própria pasta dentro do repositório da categoria correspondente.
 
 ---
 
-Obrigado pela visita! Fique à vontade para explorar os repositórios.
+Obrigado pela visita!
