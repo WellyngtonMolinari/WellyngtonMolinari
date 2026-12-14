@@ -13,6 +13,14 @@ Desenvolvedor de software com projetos em desenvolvimento web, sistemas, automa�
 | **KAG Brasil Ranking** | Ranking de jogadores com estatísticas de abates, mortes, KDR e atualização em tempo real. | [Ver demonstração](https://wellyngtonmolinari.github.io/KAGBrasilRanking/) |
 | **Snow-Boarder** | Jogo de snowboard desenvolvido com Unity. | [Ver demonstração](https://simmer.io/@Wellyngton/snowboarder) |
 
+## Projetos em desenvolvimento
+
+Alguns trabalhos permanecem em repositórios privados enquanto passam por implementação e revisão:
+
+- **Agent Shopee:** API em Python/FastAPI com pipeline ETL, cálculo de indicadores, recomendações e geração de relatórios. Parte do fluxo atual utiliza dados simulados.
+- **Fullstack POS:** sistema Laravel com módulos de produtos, clientes, fornecedores, equipe, despesas e ponto de venda; em revisão e validação.
+- **Audio to SRT:** ferramenta Python para transcrição de áudio e geração de legendas no formato SRT, baseada em Whisper.
+
 ## Tecnologias e ferramentas
 
 **Web e frontend**
