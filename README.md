@@ -26,4 +26,4 @@ Acesse uma categoria para encontrar os projetos correspondentes. As descrições
 
 ---
 
-**Acesso aos repositórios:** Web-Development é público. Os outros cinco catálogos permanecem privados e exigem acesso autorizado para visualizar seus projetos e códigos.
+**Repositórios:** os seis catálogos estão públicos. Cada categoria reúne projetos relacionados, com seus respectivos inventários e links para os códigos.
