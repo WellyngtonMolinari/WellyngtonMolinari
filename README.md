@@ -9,12 +9,12 @@ Desenvolvedor de software com interesse em criar soluções práticas para web, 
 
 Acesse uma categoria para encontrar os projetos correspondentes. As descrições, tecnologias e informações de cada aplicação estão disponíveis nos respectivos repositórios.
 
-- 🌐 [**Aplicações web e interfaces**](https://github.com/WellyngtonMolinari/Web-Development)
-- 🧾 [**Sistemas e aplicações de negócio**](https://github.com/WellyngtonMolinari/Business-Systems)
-- ⚙️ [**Automações e ferramentas**](https://github.com/WellyngtonMolinari/Automation-Tools)
-- 🎮 [**Jogos e projetos Unity**](https://github.com/WellyngtonMolinari/Unity-Games)
-- 🕹️ [**Comunidade, mods e ferramentas de jogos**](https://github.com/WellyngtonMolinari/Gaming-Community)
-- 📚 [**Estudos e aprendizagem**](https://github.com/WellyngtonMolinari/Learning-Projects)
+- 🌐 [**Aplicações web e interfaces**](https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects)
+- 🧾 [**Sistemas e aplicações de negócio**](https://github.com/WellyngtonMolinari/Business-Systems/tree/main/projects)
+- ⚙️ [**Automações e ferramentas**](https://github.com/WellyngtonMolinari/Automation-Tools/tree/main/projects)
+- 🎮 [**Jogos e projetos Unity**](https://github.com/WellyngtonMolinari/Unity-Games/tree/main/projects)
+- 🕹️ [**Comunidade, mods e ferramentas de jogos**](https://github.com/WellyngtonMolinari/Gaming-Community/tree/main/projects)
+- 📚 [**Estudos e aprendizagem**](https://github.com/WellyngtonMolinari/Learning-Projects/tree/main/projects)
 
 ## Tecnologias
 
